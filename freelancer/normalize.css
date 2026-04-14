@@ -1,0 +1,65 @@
+/* normalize.css básico */
+
+/* 1. Corrige el tamaño del texto en navegadores */
+html {
+  line-height: 1.15;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* 2. Quita el margen del body */
+body {
+  margin: 0;
+}
+
+/* 3. Hace que los títulos se vean bien */
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+/* 4. Corrige enlaces */
+a {
+  background-color: transparent;
+}
+
+/* 5. Corrige imágenes */
+img {
+  border-style: none;
+}
+
+/* 6. Corrige botones */
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 100%;
+  margin: 0;
+}
+
+/* 7. Apariencia correcta de botones */
+button,
+[type="button"],
+[type="reset"],
+[type="submit"] {
+  -webkit-appearance: button;
+}
+
+/* 8. Quita borde interno en Firefox */
+button::-moz-focus-inner,
+[type="button"]::-moz-focus-inner,
+[type="reset"]::-moz-focus-inner,
+[type="submit"]::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+
+/* 9. Corrige textarea */
+textarea {
+  overflow: auto;
+}
+
+/* 10. Tablas */
+table {
+  border-collapse: collapse;
+}
